@@ -4,3 +4,5 @@
 * ### [Meetings](https://github.com/MercyMePlz/reevaluatingProject/wiki/Meetings)
 
 * ### [Roles](https://github.com/MercyMePlz/reevaluatingProject/wiki/Roles)
+
+* ### [Highlights](https://github.com/MercyMePlz/reevaluatingProject/wiki/Highlights)
