@@ -16,5 +16,6 @@
 
 ### **27/03/2022 19:00**
 > * Τελική απόφαση για το business model και τους πελάτες της εφαρμογής μας (Εφαρμογή για φροντηστήρια)
-> * Πρώτα design των κύριων σελιδών (signin, signup, λίστα με quiz, λίστα μαθημάτων)
+> * Πρώτα design των κύριων σελιδών (https://www.figma.com/file/QnqcvfFgqcDJU0ITne3pzo/%CE%91%CE%94%CE%9F%CE%A0%CE%A3%CE%95-1st?node-id=0%3A1)
+
 
