@@ -14,3 +14,7 @@
 > * Ανάλυση των Work Packages του project μας ([Work Packages](https://docs.google.com/spreadsheets/d/1x2aYgVI75aLjjTFEWiFjXrhCdzInriFjozHe3_0FOMs/edit#gid=857874532))
 ![Location 2](https://user-images.githubusercontent.com/51758172/159249368-f667ff28-1ebd-49fe-b889-829b90f475c0.png)
 
+### **27/03/2022 19:00**
+> * Τελική απόφαση για το business model και τους πελάτες της εφαρμογής μας (Εφαρμογή για φροντηστήρια)
+> * Πρώτα design των κύριων σελιδών (signin, signup, λίστα με quiz, λίστα μαθημάτων)
+
