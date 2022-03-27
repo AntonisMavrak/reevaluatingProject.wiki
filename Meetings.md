@@ -10,7 +10,7 @@
 > * Πρώτες ιδέες για το πώς θα λειτουργεί η εφαρμογή και τι θα είναι υποχρεωτικό να έχει
 ![Location 1](https://user-images.githubusercontent.com/51758172/159163418-d2dc8815-3be1-436e-8c15-adc4b03127c8.png)
 
-### **20/03/2022**
+### **20/03/2022 19:00**
 > * Ανάλυση των Work Packages του project μας ([Work Packages](https://docs.google.com/spreadsheets/d/1x2aYgVI75aLjjTFEWiFjXrhCdzInriFjozHe3_0FOMs/edit#gid=857874532))
 ![Location 2](https://user-images.githubusercontent.com/51758172/159249368-f667ff28-1ebd-49fe-b889-829b90f475c0.png)
 
