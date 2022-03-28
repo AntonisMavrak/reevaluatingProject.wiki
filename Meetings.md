@@ -2,9 +2,10 @@
 > * Αποστολή email
 ![unknown](https://user-images.githubusercontent.com/51758172/159159610-7a1a58aa-ef55-4911-abf5-5e86f870f735.png)
 
+
 ### **13/03/2022 19:00**
 > * Διαχωρισμός ρόλων
-> * Καθορισμένος τρόπος επικοινωνίας μας θα είναι η πλατφόρμα Discord και Messenger (https://drive.google.com/file/d/165TaXR58Dn7zDicyDGnZ1e3rP6hYsyY9/view?usp=sharing)
+> * [Καθορισμένος τρόπος επικοινωνίας μας θα είναι η πλατφόρμα Discord και Messenger](https://drive.google.com/file/d/165TaXR58Dn7zDicyDGnZ1e3rP6hYsyY9/view?usp=sharing)
 > * Το project θα γίνει σε Web εφαρμογή
 > * Πιθανές γλώσσες υλοποίησης PHP/Bootstrap/JS/HTML/CSS/MySQL
 > * Πρώτες ιδέες για το πώς θα λειτουργεί η εφαρμογή και τι θα είναι υποχρεωτικό να έχει
@@ -14,9 +15,10 @@
 > * Ανάλυση των Work Packages του project μας ([Work Packages](https://docs.google.com/spreadsheets/d/1x2aYgVI75aLjjTFEWiFjXrhCdzInriFjozHe3_0FOMs/edit#gid=857874532))
 ![Location 2](https://user-images.githubusercontent.com/51758172/159249368-f667ff28-1ebd-49fe-b889-829b90f475c0.png)
 
+
 ### **27/03/2022 19:00**
-> * Τελική απόφαση για το business model και τους πελάτες της εφαρμογής μας (Εφαρμογή για φροντηστήρια: https://docs.google.com/document/d/1jfFrnvFo6_eWPw3cM9hf72A2qNX4CZq7Uq8w_UCAxrg/edit)
-> * Πρώτα design των κύριων σελιδών (https://www.figma.com/file/QnqcvfFgqcDJU0ITne3pzo/%CE%91%CE%94%CE%9F%CE%A0%CE%A3%CE%95-1st?node-id=0%3A1)
-> * Πρώτη ιδέα του database
+> * [Τελική απόφαση για το business model και τους πελάτες της εφαρμογής μας (Εφαρμογή για φροντηστήρια )](https://docs.google.com/document/d/1jfFrnvFo6_eWPw3cM9hf72A2qNX4CZq7Uq8w_UCAxrg/edit)
+> * [Πρώτα design των κύριων σελιδών](https://www.figma.com/file/QnqcvfFgqcDJU0ITne3pzo/%CE%91%CE%94%CE%9F%CE%A0%CE%A3%CE%95-1st?node-id=0%3A1)
+> * [Πρώτη ιδέα του database](https://drive.google.com/file/d/1AvlYlc_QGdfvoLYi_ejuDG5GyRkkD5Cd/view?usp=sharing)
 
 
