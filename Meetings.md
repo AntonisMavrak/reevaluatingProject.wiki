@@ -7,7 +7,7 @@
 > * Διαχωρισμός ρόλων
 > * [Καθορισμένος τρόπος επικοινωνίας μας θα είναι η πλατφόρμα Discord και Messenger](https://drive.google.com/file/d/165TaXR58Dn7zDicyDGnZ1e3rP6hYsyY9/view?usp=sharing)
 > * Το project θα γίνει σε Web εφαρμογή
-> * Πιθανές γλώσσες υλοποίησης PHP/Bootstrap/JS/HTML/CSS/MySQL
+> * Πιθανές γλώσσες υλοποίησης C#/.NET/Bootstrap/JS/HTML/CSS/MySQL/JQUERY
 > * Πρώτες ιδέες για το πώς θα λειτουργεί η εφαρμογή και τι θα είναι υποχρεωτικό να έχει
 ![Location 1](https://user-images.githubusercontent.com/51758172/159163418-d2dc8815-3be1-436e-8c15-adc4b03127c8.png)
 
