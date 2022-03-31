@@ -20,6 +20,10 @@
 > * [Τελική απόφαση για το business model και τους πελάτες της εφαρμογής μας (Εφαρμογή για φροντηστήρια )](https://docs.google.com/document/d/1jfFrnvFo6_eWPw3cM9hf72A2qNX4CZq7Uq8w_UCAxrg/edit)
 > * [Πρώτα design των κύριων σελιδών](https://www.figma.com/file/QnqcvfFgqcDJU0ITne3pzo/%CE%91%CE%94%CE%9F%CE%A0%CE%A3%CE%95-1st?node-id=0%3A1)
 > * [Πρώτη ιδέα του database](https://drive.google.com/file/d/1AvlYlc_QGdfvoLYi_ejuDG5GyRkkD5Cd/view?usp=sharing)
+>
+> ![agile](https://user-images.githubusercontent.com/51758172/161100100-c364a426-9f01-4239-bc09-fb59691ce476.png)
 
 ### **31/03/2022 19:00**
 > * Ανάλυση και καταγραφή των [Functional Requirements](https://docs.google.com/spreadsheets/d/1x2aYgVI75aLjjTFEWiFjXrhCdzInriFjozHe3_0FOMs/edit#gid=537269736) της εφαρμογής μας
+
+
