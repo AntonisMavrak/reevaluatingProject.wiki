@@ -1,5 +1,6 @@
 ### Παπαδοπούλου Μαρία
 * UI/UX
+* Testing
 
 ### Μαυράκης Αντώνιος
 * Project Manager
@@ -7,9 +8,11 @@
 
 ### Χρήστου Αθανάσιος
 * Front-End Developer
+* UI/UX
 
 ### Στεργίου Κυριάκος 
 * Front-End Developer
+* Testing
 
 ### Μπαντάνης Θεοφάνης
 * DevOps
@@ -17,3 +20,4 @@
 
 ### Τζήμας Χρήστος
 * Back-End Developer
+* Security 
