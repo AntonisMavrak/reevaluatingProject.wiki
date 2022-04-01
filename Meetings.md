@@ -23,7 +23,7 @@
 >
 > ![agile](https://user-images.githubusercontent.com/51758172/161100100-c364a426-9f01-4239-bc09-fb59691ce476.png)
 
-### **31/03/2022 19:00**
+### **31/03/2022 20:15**
 > * Ανάλυση και καταγραφή των [Functional Requirements](https://docs.google.com/spreadsheets/d/1x2aYgVI75aLjjTFEWiFjXrhCdzInriFjozHe3_0FOMs/edit#gid=537269736) της εφαρμογής μας
 
 
