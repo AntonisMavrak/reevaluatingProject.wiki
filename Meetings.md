@@ -26,4 +26,10 @@
 ### **31/03/2022 20:15**
 > * Ανάλυση και καταγραφή των [Functional Requirements](https://docs.google.com/spreadsheets/d/1x2aYgVI75aLjjTFEWiFjXrhCdzInriFjozHe3_0FOMs/edit#gid=537269736) της εφαρμογής μας
 
+### **10/04/2022 21:00**
+> * Ολοκλήρωση των style sheets [SignUp, Login](https://drive.google.com/file/d/1Q2vIuU2ZJR0NUtK22bDaSwfoQ3HjmCzt/view?usp=sharing)
 
+### **17/04/2022 21:00**
+> * Δημιουργία ενός blueprint στο πως θα διαχειρίζεται η ιστοσελίδα μας.
+> * Εύρεση κάποιων bugs που δημιουργούνται σε διαφορετικά browsers
+> * Σύνδεση της βάσης με την εφαρμογή
