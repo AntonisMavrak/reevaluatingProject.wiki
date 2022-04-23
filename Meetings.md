@@ -29,7 +29,7 @@
 ### **10/04/2022 21:00**
 > * Ολοκλήρωση των style sheets [SignUp, Login](https://drive.google.com/file/d/1Q2vIuU2ZJR0NUtK22bDaSwfoQ3HjmCzt/view?usp=sharing)
 
-### **17/04/2022 21:00**
+### **17/04/2022 16:45**
 > * Δημιουργία ενός blueprint στο πως θα διαχειρίζεται η ιστοσελίδα μας.
 > * Εύρεση κάποιων bugs που δημιουργούνται σε διαφορετικά browsers
 > * Σύνδεση της βάσης με την εφαρμογή
