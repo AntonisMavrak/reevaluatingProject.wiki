@@ -5,6 +5,7 @@
 ### Μαυράκης Αντώνιος
 * Project Manager
 * Back-End Developer
+* DevOps
 
 ### Χρήστου Αθανάσιος
 * Front-End Developer
@@ -15,7 +16,7 @@
 * Testing
 
 ### Μπαντάνης Θεοφάνης
-* DevOps
+* UI/UX
 * Testing
 
 ### Τζήμας Χρήστος
