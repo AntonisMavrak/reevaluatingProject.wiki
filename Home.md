@@ -1,7 +1,7 @@
 
 * ### [Functional Requirements](https://docs.google.com/spreadsheets/d/1x2aYgVI75aLjjTFEWiFjXrhCdzInriFjozHe3_0FOMs/edit?usp=sharing)
 
-* ### [Work Packages](https://docs.google.com/spreadsheets/d/1x2aYgVI75aLjjTFEWiFjXrhCdzInriFjozHe3_0FOMs/edit?usp=sharing)
+* ### [Work Packages](https://docs.google.com/spreadsheets/d/1x2aYgVI75aLjjTFEWiFjXrhCdzInriFjozHe3_0FOMs/edit#gid=857874532)
 
 * ### [Meetings](https://github.com/MercyMePlz/reevaluatingProject/wiki/Meetings)
 
