@@ -1,6 +1,5 @@
 ### Παπαδοπούλου Μαρία
 * UI/UX
-* Testing
 
 ### Μαυράκης Αντώνιος
 * Project Manager
