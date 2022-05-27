@@ -1,11 +1,12 @@
 ### Μαυράκης Αντώνιος
 * Project Manager
 * Back-End Developer
-* DevOps
+
 
 ### Χρήστου Αθανάσιος
 * Front-End Developer
 * UI/UX
+* DevOps
 
 ### Παπαδοπούλου Μαρία
 * UI/UX
