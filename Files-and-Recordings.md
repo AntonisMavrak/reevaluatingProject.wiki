@@ -5,3 +5,6 @@ https://drive.google.com/drive/folders/1CdaSa92YLNN-1mhShThRouIacBKEsF9V?usp=sha
 ### **e-Quiz link**
 
 http://comebacks.eu/
+
+*** **My Discord Template**
+https://discord.new/wQS6WrZCvRnV
