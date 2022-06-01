@@ -27,6 +27,7 @@
 > * Ανάλυση και καταγραφή των [Functional Requirements](https://docs.google.com/spreadsheets/d/1x2aYgVI75aLjjTFEWiFjXrhCdzInriFjozHe3_0FOMs/edit#gid=537269736) της εφαρμογής μας
 
 ### **10/04/2022 21:00**
+> * [Νέο Design](https://www.figma.com/file/SBxTPdC4BPIWIHYjVAkPVd/ADOPSE)
 > * Ολοκλήρωση των style sheets [SignUp, Login](https://drive.google.com/file/d/1Q2vIuU2ZJR0NUtK22bDaSwfoQ3HjmCzt/view?usp=sharing)
 
 ### **17/04/2022 16:45**
