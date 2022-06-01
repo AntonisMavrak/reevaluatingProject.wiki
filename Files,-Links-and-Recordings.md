@@ -6,5 +6,5 @@ https://drive.google.com/drive/folders/1CdaSa92YLNN-1mhShThRouIacBKEsF9V?usp=sha
 
 http://comebacks.eu/
 
-### **My Discord Template**
+### **Antonis Discord Template**
 https://discord.new/wQS6WrZCvRnV
