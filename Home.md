@@ -9,5 +9,5 @@
 
 * ### [Highlights](https://github.com/MercyMePlz/reevaluatingProject/wiki/Highlights)
 
-* ### [Files and recordings](https://github.com/MercyMePlz/reevaluatingProject/wiki/Files-and-Recordings)
+* ### [Files and recordings](https://github.com/AntonisMavrak/reevaluatingProject/wiki/Files,-Links-and-Recordings)
 
